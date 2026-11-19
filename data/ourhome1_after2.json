@@ -1,0 +1,69 @@
+{
+  "version": "2.0",
+  "template": {
+    "outputs": [
+      {
+        "carousel": {
+          "type": "textCard",
+          "items": [
+            {
+              "title": "12.08(화) 국민은행 신관 - A (1221 kcal)",
+              "description": "송탄식부대찌개*당면사리 ✓\n쌀밥\n어묵계란전\n마카로니콘샐러드\n콩나물무침"
+            },
+            {
+              "title": "12.08(화) 국민은행 신관 - B (870 kcal)",
+              "description": "닭목살구이덮밥 ✓\n팽이장국\n깐풍두부\n락교&초생강"
+            },
+            {
+              "title": "12.08(화) 국민은행 신관 - C (1180 kcal)",
+              "description": "빠네크림파스타 ✓\n야채볶음밥(소)\n치킨텐더샐러드\n수제야채피클"
+            },
+            {
+              "title": "12.08(화) 국민은행 신관 - 샐러드바 (380 kcal)",
+              "description": "그린샐러드 ✓\n오리엔탈드레싱\n딸기요거트드레싱\n알배기시저샐러드\n누네띠네\n100%현미밥\n석박지\n누룽지"
+            },
+            {
+              "title": "12.08(화) 국민은행 신관 - 밀박스 (319 kcal)",
+              "description": "치킨타코샐러드 ✓\n"
+            },
+            {
+              "title": "12.08(화) 국민은행 신관 - 밀박스 (355 kcal)",
+              "description": "비프머쉬룸샐러드 ✓\n"
+            },
+            {
+              "title": "12.08(화) 국민은행 신관 - 밀박스 (573 kcal)",
+              "description": "피넛버터사과샐러드 ✓\n블루베리 그래놀라 그릭요거트"
+            }
+          ]
+        }
+      }
+    ],
+    "quickReplies": [
+      {
+        "label": "오늘",
+        "action": "message",
+        "messageText": "오늘 국민은행 신관 메뉴 알려줘~!"
+      },
+      {
+        "label": "내일",
+        "action": "message",
+        "messageText": "내일 국민은행 신관 메뉴 알려줘~!"
+      },
+      {
+        "label": "모레",
+        "action": "message",
+        "messageText": "모레 국민은행 신관 메뉴 알려줘~!"
+      },
+      {
+        "label": "처음으로",
+        "action": "message",
+        "messageText": "처음으로"
+      },
+      {
+        "label": "큽식이 추천(AI)",
+        "action": "message",
+        "messageText": "오늘 국민은행 신관 큽식이(AI) 추천메뉴 뭐야~?"
+      }
+    ]
+  }
+}

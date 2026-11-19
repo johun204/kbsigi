@@ -1,0 +1,61 @@
+{
+  "version": "2.0",
+  "template": {
+    "outputs": [
+      {
+        "carousel": {
+          "type": "textCard",
+          "items": [
+            {
+              "title": "12.08(화) 국민은행 본점 - A (897 kcal)",
+              "description": "쇠고기무국*당면사리 ✓\n쌀밥\n오징어불고기\n호박볶음\n검정콩조림"
+            },
+            {
+              "title": "12.08(화) 국민은행 본점 - B (815 kcal)",
+              "description": "눈꽃치즈닭갈비볶음밥*지단채 ✓\n미소시루\n핫도그*스위트칠리/허니\n레몬양배추피클"
+            },
+            {
+              "title": "12.08(화) 국민은행 본점 - 샐러드바 (307 kcal)",
+              "description": "그린샐러드 ✓\n오리엔탈드레싱\n포도드레싱\n미역줄기볶음\n옥수수콘\n100%통곡물현미밥\n누룽지\n깍두기"
+            },
+            {
+              "title": "12.08(화) 국민은행 본점 - 인더박스 (376 kcal)",
+              "description": "로메인시저샐러드 ✓\n"
+            },
+            {
+              "title": "12.08(화) 국민은행 본점 - 인더박스(저탄소샐러드) (179 kcal)",
+              "description": "리코타오렌지샐러드 ✓\n"
+            }
+          ]
+        }
+      }
+    ],
+    "quickReplies": [
+      {
+        "label": "오늘",
+        "action": "message",
+        "messageText": "오늘 국민은행 본점 메뉴 알려줘~!"
+      },
+      {
+        "label": "내일",
+        "action": "message",
+        "messageText": "내일 국민은행 본점 메뉴 알려줘~!"
+      },
+      {
+        "label": "모레",
+        "action": "message",
+        "messageText": "모레 국민은행 본점 메뉴 알려줘~!"
+      },
+      {
+        "label": "처음으로",
+        "action": "message",
+        "messageText": "처음으로"
+      },
+      {
+        "label": "큽식이 추천(AI)",
+        "action": "message",
+        "messageText": "오늘 국민은행 본점 큽식이(AI) 추천메뉴 뭐야~?"
+      }
+    ]
+  }
+}
