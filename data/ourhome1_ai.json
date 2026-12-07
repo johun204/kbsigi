@@ -1,0 +1,45 @@
+{
+  "template": {
+    "outputs": [
+      {
+        "basicCard": {
+          "title": "12.24(목) 국민은행 신관 - A (958 kcal)",
+          "description": "이 메뉴는 958kcal로 한 끼 식사에 적합한 칼로리를 제공합니다. 미나리닭전골, 보리밥, 수제옥수수전 등 다양한 식단이 균형 잡힌 영양소를 제공합니다.\n\n※ 위 내용은 생성형 AI를 통해 작성되었습니다.",
+          "thumbnail": {
+            "imageUrl": "https://mealcareapi.ourhome.co.kr/resources/files/apps/menu/c2e7f6a2-d165-46bc-8076-4920e5b50aa1.jpg"
+          },
+          "buttons": [
+            {
+              "action": "webLink",
+              "label": "사진 크게보기",
+              "webLinkUrl": "https://mealcareapi.ourhome.co.kr/resources/files/apps/menu/c2e7f6a2-d165-46bc-8076-4920e5b50aa1.jpg"
+            }
+          ]
+        }
+      }
+    ],
+    "quickReplies": [
+      {
+        "label": "오늘",
+        "action": "message",
+        "messageText": "오늘 국민은행 신관 메뉴 알려줘~!"
+      },
+      {
+        "label": "내일",
+        "action": "message",
+        "messageText": "내일 국민은행 신관 메뉴 알려줘~!"
+      },
+      {
+        "label": "모레",
+        "action": "message",
+        "messageText": "모레 국민은행 신관 메뉴 알려줘~!"
+      },
+      {
+        "label": "처음으로",
+        "action": "message",
+        "messageText": "처음으로"
+      }
+    ]
+  },
+  "version": "2.0"
+}
