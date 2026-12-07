@@ -1,0 +1,45 @@
+{
+  "template": {
+    "outputs": [
+      {
+        "basicCard": {
+          "title": "12.31(목) 한국교직원공제회 - 한식(중식)",
+          "description": "돌솥오색비빔밥은 잡곡과 다양한 채소가 어우러져 영양 균형을 맞춘 메인 식사입니다. 단백질인 미역국과 한입떡갈비조림이 포함되어 포만감과 건강을 동시에 제공합니다.\n\n※ 위 내용은 생성형 AI를 통해 작성되었습니다.",
+          "thumbnail": {
+            "imageUrl": "https://fsmealimageprd.ifresh.co.kr/meal/85ab506d-902b-4ec5-90f1-8eb1a5b53f61_IMG_0403.jpeg"
+          },
+          "buttons": [
+            {
+              "action": "webLink",
+              "label": "사진 크게보기",
+              "webLinkUrl": "https://fsmealimageprd.ifresh.co.kr/meal/85ab506d-902b-4ec5-90f1-8eb1a5b53f61_IMG_0403.jpeg"
+            }
+          ]
+        }
+      }
+    ],
+    "quickReplies": [
+      {
+        "label": "오늘",
+        "action": "message",
+        "messageText": "오늘 한국교직원공제회 메뉴 알려줘~!"
+      },
+      {
+        "label": "내일",
+        "action": "message",
+        "messageText": "내일 한국교직원공제회 메뉴 알려줘~!"
+      },
+      {
+        "label": "모레",
+        "action": "message",
+        "messageText": "모레 한국교직원공제회 메뉴 알려줘~!"
+      },
+      {
+        "label": "처음으로",
+        "action": "message",
+        "messageText": "처음으로"
+      }
+    ]
+  },
+  "version": "2.0"
+}

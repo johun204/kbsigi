@@ -1,0 +1,45 @@
+{
+  "template": {
+    "outputs": [
+      {
+        "basicCard": {
+          "title": "12.31(목) 국민은행 IT센터 - 한식코너(중식)",
+          "description": "이 메뉴는 마파두부덮밥 등 단백질이 풍부한 한국식 메인 요리와 김치, 계란국 등 다양한 side 메뉴가 구성되어 영양 균형이 잘 갖춰져 있습니다. 특히 따뜻한 국과 반찬류가 곁들어져 식사가 든든하고 건강에 도움이 됩니다.\n\n※ 위 내용은 생성형 AI를 통해 작성되었습니다.",
+          "thumbnail": {
+            "imageUrl": "https://fsmealimageprd.ifresh.co.kr/meal/3679590c-8e20-40cf-bebb-89249202a4c9_IMG_6405.jpeg"
+          },
+          "buttons": [
+            {
+              "action": "webLink",
+              "label": "사진 크게보기",
+              "webLinkUrl": "https://fsmealimageprd.ifresh.co.kr/meal/3679590c-8e20-40cf-bebb-89249202a4c9_IMG_6405.jpeg"
+            }
+          ]
+        }
+      }
+    ],
+    "quickReplies": [
+      {
+        "label": "오늘",
+        "action": "message",
+        "messageText": "오늘 국민은행 IT센터 메뉴 알려줘~!"
+      },
+      {
+        "label": "내일",
+        "action": "message",
+        "messageText": "내일 국민은행 IT센터 메뉴 알려줘~!"
+      },
+      {
+        "label": "모레",
+        "action": "message",
+        "messageText": "모레 국민은행 IT센터 메뉴 알려줘~!"
+      },
+      {
+        "label": "처음으로",
+        "action": "message",
+        "messageText": "처음으로"
+      }
+    ]
+  },
+  "version": "2.0"
+}

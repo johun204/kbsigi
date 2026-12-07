@@ -1,0 +1,35 @@
+{
+  "template": {
+    "outputs": [
+      {
+        "textCard": {
+          "title": "12.31(목) 국민은행 본점 - A (696 kcal)",
+          "description": "이 날의 메인은 사골우거지탕으로, 칼로리 696kcal로 점심 식사로 충분한 에너지 제공. 사골 우려낸 국물에 우거지와 다양한 반찬이 어우러져 영양 균형을 맞췄습니다.\n\n※ 위 내용은 생성형 AI를 통해 작성되었습니다."
+        }
+      }
+    ],
+    "quickReplies": [
+      {
+        "label": "오늘",
+        "action": "message",
+        "messageText": "오늘 국민은행 본점 메뉴 알려줘~!"
+      },
+      {
+        "label": "내일",
+        "action": "message",
+        "messageText": "내일 국민은행 본점 메뉴 알려줘~!"
+      },
+      {
+        "label": "모레",
+        "action": "message",
+        "messageText": "모레 국민은행 본점 메뉴 알려줘~!"
+      },
+      {
+        "label": "처음으로",
+        "action": "message",
+        "messageText": "처음으로"
+      }
+    ]
+  },
+  "version": "2.0"
+}

@@ -1,0 +1,56 @@
+{
+  "version": "2.0",
+  "template": {
+    "outputs": [
+      {
+        "carousel": {
+          "type": "textCard",
+          "items": [
+            {
+              "title": "01.04(월) 국민은행 본점 - A (729 kcal)",
+              "description": "떡만두국 ✓\n쌀밥(소)\n오미산적\n알감자조림\n고들빼기지"
+            },
+            {
+              "title": "01.04(월) 국민은행 본점 - B (984 kcal)",
+              "description": "김치필라프*계란후라이 ✓\n유부장국\n통살새우까스*타르타르\n반달단무지"
+            },
+            {
+              "title": "01.04(월) 국민은행 본점 - 샐러드바 (260 kcal)",
+              "description": "그린샐러드 ✓\n오리엔탈드레싱\n흑임자드레싱\n돌나물*초장\n옥수수차\n100%통곡물현미밥\n누룽지\n깍두기"
+            },
+            {
+              "title": "01.04(월) 국민은행 본점 - 인더박스 (292 kcal)",
+              "description": "치킨타코샐러드 ✓\n"
+            },
+            {
+              "title": "01.04(월) 국민은행 본점 - 인더박스(저탄소샐러드) (178 kcal)",
+              "description": "단호박매쉬두부샐러드 ✓\n"
+            }
+          ]
+        }
+      }
+    ],
+    "quickReplies": [
+      {
+        "label": "오늘",
+        "action": "message",
+        "messageText": "오늘 국민은행 본점 메뉴 알려줘~!"
+      },
+      {
+        "label": "내일",
+        "action": "message",
+        "messageText": "내일 국민은행 본점 메뉴 알려줘~!"
+      },
+      {
+        "label": "모레",
+        "action": "message",
+        "messageText": "모레 국민은행 본점 메뉴 알려줘~!"
+      },
+      {
+        "label": "처음으로",
+        "action": "message",
+        "messageText": "처음으로"
+      }
+    ]
+  }
+}
