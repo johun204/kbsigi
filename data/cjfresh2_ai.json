@@ -1,0 +1,45 @@
+{
+  "template": {
+    "outputs": [
+      {
+        "basicCard": {
+          "title": "12.18(금) 한국교직원공제회 - 일품(중식)",
+          "description": "This menu offers a hearty serving of grilled chicken rich in protein, providing sustained energy for the afternoon.\nIt also includes rice and udon, making it a well‑rounded main dish compared to lighter options.\n\n※ 위 내용은 생성형 AI를 통해 작성되었습니다.",
+          "thumbnail": {
+            "imageUrl": "https://fsmealimageprd.ifresh.co.kr/meal/fed5530d-fd14-440f-ad31-39091992cb6f_IMG_0291.jpeg"
+          },
+          "buttons": [
+            {
+              "action": "webLink",
+              "label": "사진 크게보기",
+              "webLinkUrl": "https://fsmealimageprd.ifresh.co.kr/meal/fed5530d-fd14-440f-ad31-39091992cb6f_IMG_0291.jpeg"
+            }
+          ]
+        }
+      }
+    ],
+    "quickReplies": [
+      {
+        "label": "오늘",
+        "action": "message",
+        "messageText": "오늘 한국교직원공제회 메뉴 알려줘~!"
+      },
+      {
+        "label": "내일",
+        "action": "message",
+        "messageText": "내일 한국교직원공제회 메뉴 알려줘~!"
+      },
+      {
+        "label": "모레",
+        "action": "message",
+        "messageText": "모레 한국교직원공제회 메뉴 알려줘~!"
+      },
+      {
+        "label": "처음으로",
+        "action": "message",
+        "messageText": "처음으로"
+      }
+    ]
+  },
+  "version": "2.0"
+}

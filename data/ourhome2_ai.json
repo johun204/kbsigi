@@ -1,0 +1,35 @@
+{
+  "template": {
+    "outputs": [
+      {
+        "textCard": {
+          "title": "12.18(금) 국민은행 본점 - A (818 kcal)",
+          "description": "이 메뉴는 파듬뿍육개장과 다양한 반찬을 제공하여 균형 잡힌 영양을 제공합니다. 고단백·저지방 식단이 필요한 점심에 적합합니다.\n\n※ 위 내용은 생성형 AI를 통해 작성되었습니다."
+        }
+      }
+    ],
+    "quickReplies": [
+      {
+        "label": "오늘",
+        "action": "message",
+        "messageText": "오늘 국민은행 본점 메뉴 알려줘~!"
+      },
+      {
+        "label": "내일",
+        "action": "message",
+        "messageText": "내일 국민은행 본점 메뉴 알려줘~!"
+      },
+      {
+        "label": "모레",
+        "action": "message",
+        "messageText": "모레 국민은행 본점 메뉴 알려줘~!"
+      },
+      {
+        "label": "처음으로",
+        "action": "message",
+        "messageText": "처음으로"
+      }
+    ]
+  },
+  "version": "2.0"
+}

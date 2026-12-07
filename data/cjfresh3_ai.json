@@ -1,0 +1,35 @@
+{
+  "template": {
+    "outputs": [
+      {
+        "textCard": {
+          "title": "12.18(금) 국민은행 IT센터 - 한식코너(중식)",
+          "description": "12월 18일(금) 제공되는 한식코너는 베테랑칼국수, 물만두찜, 모듬버섯볶음, 배추김치 등 다양한 메뉴가 포함되어 있어 단백질과 식이섬유를 골고루 섭취할 수 있다. 따뜻한 칼국수와 다양한 볶음류가 어우러져 든든한 점심을 제공한다.\n\n※ 위 내용은 생성형 AI를 통해 작성되었습니다."
+        }
+      }
+    ],
+    "quickReplies": [
+      {
+        "label": "오늘",
+        "action": "message",
+        "messageText": "오늘 국민은행 IT센터 메뉴 알려줘~!"
+      },
+      {
+        "label": "내일",
+        "action": "message",
+        "messageText": "내일 국민은행 IT센터 메뉴 알려줘~!"
+      },
+      {
+        "label": "모레",
+        "action": "message",
+        "messageText": "모레 국민은행 IT센터 메뉴 알려줘~!"
+      },
+      {
+        "label": "처음으로",
+        "action": "message",
+        "messageText": "처음으로"
+      }
+    ]
+  },
+  "version": "2.0"
+}
