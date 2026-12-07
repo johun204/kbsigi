@@ -1,0 +1,45 @@
+{
+  "template": {
+    "outputs": [
+      {
+        "basicCard": {
+          "title": "12.11(금) 한국교직원공제회 - 한식(중식)",
+          "description": "12월 11일 금요일에 제공되는 한국 전통 한식 메뉴로, 삼겹김치솥밥과 다양한 반찬이 포함되어 영양이 균형 잡고 포만감을 줍니다.\n고단백·고칼로리 구성으로 점심 식사의 에너지를 충분히 공급합니다.\n\n※ 위 내용은 생성형 AI를 통해 작성되었습니다.",
+          "thumbnail": {
+            "imageUrl": "https://fsmealimageprd.ifresh.co.kr/meal/3f4c3850-25be-4ec2-818f-4438035cb746_IMG_0234.jpeg"
+          },
+          "buttons": [
+            {
+              "action": "webLink",
+              "label": "사진 크게보기",
+              "webLinkUrl": "https://fsmealimageprd.ifresh.co.kr/meal/3f4c3850-25be-4ec2-818f-4438035cb746_IMG_0234.jpeg"
+            }
+          ]
+        }
+      }
+    ],
+    "quickReplies": [
+      {
+        "label": "오늘",
+        "action": "message",
+        "messageText": "오늘 한국교직원공제회 메뉴 알려줘~!"
+      },
+      {
+        "label": "내일",
+        "action": "message",
+        "messageText": "내일 한국교직원공제회 메뉴 알려줘~!"
+      },
+      {
+        "label": "모레",
+        "action": "message",
+        "messageText": "모레 한국교직원공제회 메뉴 알려줘~!"
+      },
+      {
+        "label": "처음으로",
+        "action": "message",
+        "messageText": "처음으로"
+      }
+    ]
+  },
+  "version": "2.0"
+}

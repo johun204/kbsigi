@@ -1,0 +1,45 @@
+{
+  "template": {
+    "outputs": [
+      {
+        "basicCard": {
+          "title": "12.11(금) 국민은행 IT센터 - 한식코너(중식)",
+          "description": "12월 11일(금) 제공되는 한식코너는 뚝배기 백짬뽕탕에 당면사리, 잡곡밥, 만두강정 등이 포함돼 영양 균형을 갖춘 식사입니다. 특히 단백질과 식이섬유가 풍부하여 든든한 점심이 될 것.\n\n※ 위 내용은 생성형 AI를 통해 작성되었습니다.",
+          "thumbnail": {
+            "imageUrl": "https://fsmealimageprd.ifresh.co.kr/meal/22dd364d-c659-4ad1-8ab2-0098b2b39ded_IMG_6183.jpeg"
+          },
+          "buttons": [
+            {
+              "action": "webLink",
+              "label": "사진 크게보기",
+              "webLinkUrl": "https://fsmealimageprd.ifresh.co.kr/meal/22dd364d-c659-4ad1-8ab2-0098b2b39ded_IMG_6183.jpeg"
+            }
+          ]
+        }
+      }
+    ],
+    "quickReplies": [
+      {
+        "label": "오늘",
+        "action": "message",
+        "messageText": "오늘 국민은행 IT센터 메뉴 알려줘~!"
+      },
+      {
+        "label": "내일",
+        "action": "message",
+        "messageText": "내일 국민은행 IT센터 메뉴 알려줘~!"
+      },
+      {
+        "label": "모레",
+        "action": "message",
+        "messageText": "모레 국민은행 IT센터 메뉴 알려줘~!"
+      },
+      {
+        "label": "처음으로",
+        "action": "message",
+        "messageText": "처음으로"
+      }
+    ]
+  },
+  "version": "2.0"
+}
